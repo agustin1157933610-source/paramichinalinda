@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title> CHINITA MIA💕</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<button id="btnMusic" class="btn-music">🎵 Música</button>
+
+<audio id="music" src="music/Fraces limon-CHINITA.mp3" loop></audio>
+
+<script>
+  const audio = document.getElementById("music");
+  const btn = document.getElementById("btnMusic");
+
+  btn.addEventListener("click", () => {
+    if (audio.paused) {
+      audio.play();
+      btn.innerText = "⏸️ Pausar música";
+    } else {
+      audio.pause();
+      btn.innerText = "🎵 Música";
+    }
+  });
+</script>
+
+<header class="topbar">
+  <h2>❤️ DE PARTE DEL AMOR DE TU VIDA ❤️</h2>
+  <button id="musicBtn">🎶</button>
+</header>
+
+<section class="letter">
+  <h2>CHINITA DE MI❤️</h2>
+  <p>
+    <!-- ✍️ ESCRIBÍ TU CARTA ACÁ -->
+    QUE DECIRTE...AMOR MIO TE EXTRAÑO TODOS LOS DIAS ASI QUE HICE CON MUCHO CARIÑO ESTE SITIO EN EL CUAL PUEDO EXPRESARTE A LA 
+    DISTANCIA UN POCO DE MI CARIÑO, TE AMO MUCHISIMO Y DESDE LEJITOS CON LA GORDA TE APOYAMOS EN TODAS TUS DESICIONES Y RESPONSABILIDADES,
+    TE ESPERO CON MUCHAS ANSIAS EN CASA PARA PODER ABRAZARTE CON FUERZA Y TENERTE CONMIGO PARA QUE PODAMOS DESCANSAR COMO SE DEBE, TE AMO CON EL
+    ALMA!!
+  </p>
+</section>
+
+<section class="timeline-pro">
+  <h2>TE ACORDAS?🕒</h2>
+
+  <div class="timeline-item">
+    <span class="dot"></span>
+    <img src="img/guiso.jpeg">
+    <div class="content">
+      <h3>DIA DEL GUISO NACIONAL JAJA</h3>
+      <p> 18 de octubre del 2025 , recuerdo con mucho cariño ese dia, aunque admito que estaba super nervioso con vos
+        en frente mio, un lindo recuerdo y una hermosa foto tuya que si me preguntas.... el valor emocional de 
+        tenerte conmigo con una frasadita y viendo algo en la tele fue algo muy fuerte de ver y sentir ❤️</p>
+    </div>
+  </div>
+
+  <div class="timeline-item">
+    <span class="dot"></span>
+    <img src="img/CAFE.jpeg">
+    <div class="content">
+      <h3>EN LA CAFETERIA</h3>
+      <p> 21 de octubre del 2025 , la señortia mal educada me agarra 
+        el telefono sin permiso y se saca una foto jajaja, mentere a la semana cuando
+        revise la galeria ❤️</p>
+    </div>
+  </div>
+
+  <div class="timeline-item">
+    <span class="dot"></span>
+    <img src="img/salida1.jpeg">
+    <div class="content">
+      <h3>SALIDA CHECK</h3>
+      <p>22 De noviembre del 2025 ..Otro recuerdo que le tengo cariño , aparte de lo hermosa que te viste siempre y lo bien que te vestis, me acuerdo que
+        fue una de las primeras salidas en las que me senti super comodo con vos en frente mio, recuerdo comodidad cariño
+        y el estar super cautivado por tu belleza chinita💕</p>
+    </div>
+  </div>
+
+  <div class="timeline-item">
+    <span class="dot"></span>
+    <img src="img/diadelarbol.jpeg">
+    <div class="content">
+      <h3>EL DIA DEL ARBOLITO!!</h3>
+      <p>QUE NOCHE!!🌙 la del 7 de diciembre del 2025! te juro uno de los dias mas lindos de mi vida, el poder armar con vos el arbol fue algo que para cualquiera
+        es algo simple pero para nosotros ese dia tendra un valor y cariño incomparable!! te amo mi amor T-T
+      </p>
+    </div>
+  </div>
+
+  <div class="timeline-item">
+    <span class="dot"></span>
+    <img src="img/navidad.jpeg">
+    <div class="content">
+      <h3>NAVIDAD!!!</h3>
+      <p> ESE DIA TRANQUILAMENTE PODIAS ....NO HABER ESTADO, PERO DECIDISTE QUEDARTE Y PONER DE TU TIEMPO PARA PASARLA JUNTOS...
+        ESE MOMENTO EN EL QUE TE MIRE COMO LO HAGO SIEMPRE PENSE EN ESO.... Y ENTENDI QUE TE AMO Y MUCHO,
+        EL ENTENDER ESO DE TU PARTE, ME HACER AMARTE Y REGALARTE MI LEALTAD Y CARIÑO... GRACIAS A VOS TENGO LA OPORTUNIDAD DE SER BUENO
+        MI AMOR VOS SOS UNA MUJER DE BIEN Y A CAUSA DE ESO ME CONVERTIS EN ALGUIEN QUE BUSCA SER ASI .... TE AMO CON EL ALMA AMOR MIO❤️</p>
+    </div>
+  </div>
+</section>
+
+<section class="gallery">
+  <h2>MAS FOTITOS! C: 📸</h2>
+  <div class="slider">
+    <img src="img/CHINA1.jpeg">
+    <img src="img/NOSOTROS.jpeg">
+    <img src="img/NOSOTROS2.jpeg">
+    <img src="img/CHINA2.jpeg">
+    <img src="img/NOSOTROS4.jpeg">
+    <img src="img/NOSOTROS3.jpeg">
+    <img src="img/NOSOTROS5.jpeg">
+    <img src="img/YO.jpeg">
+    <img src="img/SALIDA3.jpeg">
+    <img src="img/SALIDA2.jpeg">
+    <img src="img/salida1.jpeg">
+    <img src="img/SALIDA.jpeg">
+    <img src="img/NOSOTROS9.jpeg">
+    <img src="img/MESA.jpeg">
+  </div>
+</section>
+
+<script src="js/app.js"></script>
+
+
+</body>
+</html>
